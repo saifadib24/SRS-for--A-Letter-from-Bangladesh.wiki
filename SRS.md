@@ -23,7 +23,9 @@ portfolio as tour guide and tourist from abroad would be able to select them bas
 want to visit.
 The objective is, the tourism infrastructure gets developed and produce more currency so that the tourism
 industry as a whole can leave an impact on the GDP.
+
 **1.2 Document Conventions**
+
 The software documentation specification are described as follows:
 • Written in Times New Roman.
 • Heading style: Bold, Times New Roman, Font size:14.
