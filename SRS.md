@@ -13,6 +13,7 @@ ICT Project Management Lab(ICE-4202)
 # Chapter 1
 # Introduction
 **1.1 Purpose**
+
 The purpose of this Web Application is to strengthen the international tourism market of Bangladesh by
 offering tourists easy and hassle-free travel experience through the Web providing students as part time tourist
 guide. The product is intended for use in both at the local market and also the international market. It is also
