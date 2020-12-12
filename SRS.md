@@ -31,17 +31,21 @@ industry as a whole can leave an impact on the GDP.
 The software documentation specification are described as follows:
 
 • Written in Times New Roman.
+
 • Heading style: Bold, Times New Roman, Font size:14.
+
 • Regular text style: Italic, Times New Roman, Font size:12.
 
 **1.3 Intended Audience and Reading Suggestions**
 
-``1.3.1 Intended Audience:` The intended audience for this document is developers, Bangladesh Tourism
+`1.3.1 Intended Audience:` 
+The intended audience for this document is developers, Bangladesh Tourism
 Board, various tourism agencies and testers. The rest of the document will describe the overall description,
 requirements and features of the product. It is advised to proceed according to this order.
 As evident that the website of the Tourism Board and the Parjatan Corporation are not attracting much
 tourist views. That means we are failing to represent “Beautiful Bangladesh” in front of the world. Through,
 our project we intend to attract the tourists with interactive design and portraying the natural sights.
+
 1.3.2 Reading Suggestion: The document should be read in numerical order to properly understand the
 intended purpose of this software
 
