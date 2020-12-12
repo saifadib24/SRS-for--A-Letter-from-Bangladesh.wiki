@@ -19,6 +19,7 @@ offering tourists easy and hassle-free travel experience through the Web providi
 guide. The product is intended for use in both at the local market and also the international market. It is also
 intended to create student employment and give students the opportunity to develop their communications
 skill.
+
 The plan of process is simple. We are designing a web application, where students would have their respective
 portfolio as tour guide and tourist from abroad would be able to select them based on the area or locality they
 want to visit.
@@ -28,11 +29,14 @@ industry as a whole can leave an impact on the GDP.
 **1.2 Document Conventions**
 
 The software documentation specification are described as follows:
+
 • Written in Times New Roman.
 • Heading style: Bold, Times New Roman, Font size:14.
 • Regular text style: Italic, Times New Roman, Font size:12.
+
 **1.3 Intended Audience and Reading Suggestions**
-```1.3.1 Intended Audience:``` The intended audience for this document is developers, Bangladesh Tourism
+
+``1.3.1 Intended Audience:` The intended audience for this document is developers, Bangladesh Tourism
 Board, various tourism agencies and testers. The rest of the document will describe the overall description,
 requirements and features of the product. It is advised to proceed according to this order.
 As evident that the website of the Tourism Board and the Parjatan Corporation are not attracting much
