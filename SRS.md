@@ -46,26 +46,34 @@ As evident that the website of the Tourism Board and the Parjatan Corporation ar
 tourist views. That means we are failing to represent “Beautiful Bangladesh” in front of the world. Through,
 our project we intend to attract the tourists with interactive design and portraying the natural sights.
 
-1.3.2 Reading Suggestion: The document should be read in numerical order to properly understand the
-intended purpose of this software
+`1.3.2 Reading Suggestion:` 
+The document should be read in numerical order to properly understand the intended purpose of this software.
 
-1.4 Product Scope
-The software is a Web Application for local and international tourists. It is mainly intended to streamline
-tourism and boost the tourism economy of our country.
-The goal is to design our system utilizing the students of our country to work as a part time tourist guide and
-tourist marketing. The entire process will be maintained through our system.
+**1.4 Product Scope**
+
+The software is a Web Application for local and international tourists. It is mainly intended to streamline tourism and boost the tourism economy of our country.
+
+The goal is to design our system utilizing the students of our country to work as a part time tourist guide and tourist marketing. The entire process will be maintained through our system.
+
 The main outcome that we measure, is that the young students through classified and modern marketing would
 be able to attract more tourist. Their proper service as tourist guide would leave an impact in the tourist’s
 mind. As a whole, the tourism management system would be developed.
-1.5 References
+
+**1.5 References**
+
 1. http://tourismboard.gov.bd/
+
 This is the official website of Bangladesh Tourism Board.
+
 2. http://www.parjatan.gov.bd/
+
 This is the official website of Bangladesh Parjatan Corporation.
 
-Chapter 2
-Overall Description
-2.1 Product Perspective
+# Chapter 2
+# Overall Description
+
+**2.1 Product Perspective**
+
 Our research identifies that twenty years has elapsed of Bangladesh’s tourism industry, yet we still see it in a
 nascent position in comparison to our neighboring countries. Only 3 lacs foreign tourists came to Bangladesh
 in 2010, of which more than 70 percent came for business and official purposes. The contribution of the earning
