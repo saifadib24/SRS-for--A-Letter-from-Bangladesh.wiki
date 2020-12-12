@@ -10,9 +10,9 @@ ICT Project Management Lab(ICE-4202)
 5 December 2020
 
 
-Chapter 1
-Introduction
-1.1 Purpose
+# Chapter 1
+# Introduction
+**1.1 Purpose**
 The purpose of this Web Application is to strengthen the international tourism market of Bangladesh by
 offering tourists easy and hassle-free travel experience through the Web providing students as part time tourist
 guide. The product is intended for use in both at the local market and also the international market. It is also
@@ -23,13 +23,13 @@ portfolio as tour guide and tourist from abroad would be able to select them bas
 want to visit.
 The objective is, the tourism infrastructure gets developed and produce more currency so that the tourism
 industry as a whole can leave an impact on the GDP.
-1.2 Document Conventions
+**1.2 Document Conventions**
 The software documentation specification are described as follows:
 • Written in Times New Roman.
 • Heading style: Bold, Times New Roman, Font size:14.
 • Regular text style: Italic, Times New Roman, Font size:12.
-1.3 Intended Audience and Reading Suggestions
-1.3.1 Intended Audience: The intended audience for this document is developers, Bangladesh Tourism
+**1.3 Intended Audience and Reading Suggestions**
+```1.3.1 Intended Audience:``` The intended audience for this document is developers, Bangladesh Tourism
 Board, various tourism agencies and testers. The rest of the document will describe the overall description,
 requirements and features of the product. It is advised to proceed according to this order.
 As evident that the website of the Tourism Board and the Parjatan Corporation are not attracting much
