@@ -81,10 +81,12 @@ from tourism to the country’s GDP is less than 1 percent. The sector got recog
 But it never received attention from the government to become a vibrant industry. We also analyzed hotel
 revenues and restaurant revenues as a fraction of total retail sales. None of them matters to be too costly,
 rather the expense in this aspect is far too less to compared to those abroad.
+
 Then we realized the main issue is lack of well-designed policy in the tourism industry. The lack of development
 of the tourism industry of Bangladesh can be attributed to multiple reasons like less-prioritization of tourism
 by all previous governments, lack of budgetary allocation and scarcity of trained people in the industry. There
 is also a lack of publicity and marketing activities.
+
 Now, in approach to our solution, we intend to develop an application system which is going to be a media
 of communication and a proper marketplace of natural serene, and definitely the students are going to be the
 “man-power”. Students from different universities and colleges around the country, will have their respective
@@ -95,146 +97,227 @@ internet and search engines. The site management team is going to work on field 
 Tourist from around the globe can connect to the app which will be advertised on different sites and social
 media. After they reach the app, they can communicate with the guides they find most relevant. International
 payment methods will be used as a medium of transaction between the tourists and the guides.
-2.2 Product Functions
+
+**2.2 Product Functions**
+
 The product provides with the following functionalities:
+
 • Give the users a search bar to quickly search about any significant tourist site and additional attractions.
+
 • Includes a site directory that includes an attractive collection of popular tourists’ spots and give the user
 a visually pleasing experience while using the application.
+
 • Provide the user an intuitive and comfortable experience.
 
-2.3 User Classes and Characteristics
+**2.3 User Classes and Characteristics**
+
 The user classes for this project will be regular citizens. A user should not require advanced knowledge to use
 the product. The product must be usable by any English knowing individual. User Classes:
+
 • Reservation
+
 • Site Directory
+
 • Guide Directory
-2.4 Operating Environment
+
+**2.4 Operating Environment**
+
 The main details about it’s operating environment is:
+
 • It will be based primarily based on Windows OS.
+
 • The software would be installer based.
+
 • It would include web features like real-time guide selection.
+
 • The software would be deployed in the server and accessed through desktop.
+
 • Future platforms include IOS and Android.
-2.5 Design and Implementation Constraints
+
+**2.5 Design and Implementation Constraints**
+
 The software is intended for desktop environment only. So, users will not be able to access it using mobile or
 other platforms. Users should also have to use a modern web browser. Browsers that are too old will not be
 able to show the content properly. As per hardware, users should have a pc or laptop that has at least 2 GB
 or more RAM to properly use the software.
-2.6 User Documentation
+
+**2.6 User Documentation**
+
 The software will include a help menu that includes necessary instructions about how to use the software.
 Specifically:
+
 • Instructions about how to use the service.
+
 • F.A.Q’s(Frequently asked questions)
+
 • Customer support information such as helplines, email addresses.
+
 • Information about the software and the company.
-2.7 Assumptions and Dependencies
+
+**2.7 Assumptions and Dependencies**
+
 The software process intended to use in case of “A LETTER FROM BANGLADESH” is the “Reuse Oriented
 Software Process”. From the reference mention as earlier, we have already observed the Government Portfolio
 : http://tourismboard.gov.bd/
 We intend to use the documentation, contents and features from this website as the site has got less traffic.
 we would like to create an impact on the government tourism industry.
 
-Chapter 3
-External Interface Requirements
-3.1 User Interfaces
+# Chapter 3
+# External Interface Requirements
+**3.1 User Interfaces**
+
 This software will consist of several pages with one home page and some other additional pages. In the upper
 side of the home page, there will be slide show of some attractive pictures from different sites of Bangladesh.
 On the lower portion, there will be some pictures and detailed information of some popular and attractive
 places of Bangladesh.
+
 There will be a button all time on one corner of the screen, saying “Make a plan”. If the tourist wants to visit,
 then he can click on that and start making his plan as shown in the left pic below. But first, he has to fill up a
 form giving his information. There will also be a option for others who want to work with us as “Tour Guide”.
 They will be a button named “Want to join as Guide”. They will click on that button which will take them to
 another page, where they will fill up a form.
+
 There will also be a button named “Admins”, through which admins can log in and check all the information
 and monitor the overall system.
-3.2 Hardware Interfaces
+
+**3.2 Hardware Interfaces**
+
 This app will be basically designed for windows-based desktop PCs. This app will take little space on computer
 memory. This app requires internet connection as it is an internet-based app.
-3.3 Software Interfaces
+
+**3.3 Software Interfaces**
+
 FRONT-END SOFTWARE: JFrame BACK-END SOFTWARE: JSP, JDBC, Xampp, html
 To build this software, we will use the above components. The main IDE will be Intellij Idea IDE. We will
 use Xampp to create the database and the tables required. Html will be used to redirect the users to their
 wanted page. The given data of the users will be stored in the database automatically. Administrators can
 view, entry or edit data through login for the home page using their username and password if necessary.
-3.4 Communications Interfaces
+
+**3.4 Communications Interfaces**
+
 This software will be associated with e-mail in order to communicate with the tourists. Also, there will be
 data transfer and communication as the data given by the tourist needs to be collected and stored on our
 database.
 
-3.5 Functional Requirements
+**3.5 Functional Requirements**
+
 The functional requirements has been mentioned specifically for every feature under Chapter 4.
 
-Chapter 4
-System Features
-4.1 Optimized Searching
-4.1.1 Description and Priority
+# Chapter 4
+# System Features
+
+**4.1 Optimized Searching**
+
+`4.1.1 Description and Priority`
+
 The interface must contain a search bar resulting into the closest keyword possible in the “site directory” along
 with drop down for relative “quick searches” and “most searched tags”. The search page must also display the
 “most searched” and “top visited” list as well. This is a must-have feature for the software and is so set to
 HIGH PRIORITY.
-4.1.2 Stimulus/Response Sequences
+
+`4.1.2 Stimulus/Response Sequences`
+
 A few stimuli for the user action during the access of this feature is listed as follows:
+
 1. Drop Down List: A quick list for the relative searches displayed in a drop down while searching.
+
 2. “No Results Found” is to be displayed when the entry doesn’t match any keyword.
+
 3. Search result is to displayed in a “Scroll Down” page layout with site thumbnails and short description.
-4.1.3 Functional Requirements
+
+`4.1.3 Functional Requirements`
+
 The functional requirements are listed below as per the requirements of this particular feature:
+
 REQ-1: MOST VISITED LIST
+
 REQ-2: SEASONAL ATTRACTIONS
-4.2 Site Directory
-4.2.1 Description and Priority
+
+**4.2 Site Directory**
+
+`4.2.1 Description and Priority`
+
 The interface must include an attractive collection of popular tourists’ spots. It should give the user a visually
 pleasing experience while using the site.
 This is a must-have feature for the software and is so set to HIGH PRIORITY.
 
-4.2.2 Stimulus/Response Sequences
+`4.2.2 Stimulus/Response Sequences`
+
 A few stimuli for the user action during the access of this feature is listed as follows;
+
 1. Photobook: Show an extensive number of photos and videos of popular spots.
+
 2. Festivities: Detailed guide about seasonal and major festivities.
+
 3. Reviews: Describe the experience of our previous customers.
-4.2.3 Functional Requirements
+
+`4.2.3 Functional Requirements`
+
 The functional requirements are listed below as the per the requirements of this particular feature:
+
 REQ-1: PHOTOBOOK
+
 REQ-2: FESTIVALS
+
 REQ-3: REVIEWS
-4.3 Database
-4.3.1 Description and Priority
+
+**4.3 Database**
+
+`4.3.1 Description and Priority`
+
 The software must include 3 databases. Two of them will contain information about the guides and spot. The
 other will contain information about bookings.
 This is a must-have feature for the software and is so set to HIGH PRIORITY.
-4.3.2 Stimulus/Response Sequences
+
+`4.3.2 Stimulus/Response Sequences`
+
 A few stimuli for the user action during the access of this feature is listed as follows:
+
 1. Book: Allows the user to book a guide.
+
 2. Apply: Allows a student to apply for a job as a guide.
-4.3.3 Functional Requirements
+
+`4.3.3 Functional Requirements`
+
 The functional requirements are listed below as the per the requirements of this particular feature:
+
 REQ-1: BOOK NOW
+
 REQ-2: APPLY
 
-Chapter 5
-Other Non Functional Requirements
-5.1 Performance Requirements
+# Chapter 5
+# Other Non Functional Requirements
+**5.1 Performance Requirements**
+
 Our web app should be able to respond without any delay. Whenever an user searches for any location of any
 information he should get an instance response. The system should be able to handle large amount of data
 and should also perform all required functions under all circumstances without any retardation. The website
 should be very much user friendly and also should handle a vast amount of views at any given time.
-5.2 Safety Requirements
+
+**5.2 Safety Requirements**
+
 Every tour guide will be assigned with an ID or the membership number to get access of their own profile
 and update the status of their availability or any other specifications or requirements. All their personal
 information will be secured and there is no perceived risks for any external party or to the property.
-5.3 Security Requirements
+
+**5.3 Security Requirements**
+
 Viewers will only be able to view the site but won’t be able to modify anything. The data security will be
 ensured and the necessary information of the tour guides will remain secured. Only systems admins will remain
 complete control over the system.
-5.4 Software Quality Attributes
+
+**5.4 Software Quality Attributes**
+
 Our web app will instantly show the results to any queries to all the viewers and the database will be well
 organized to store the huge amount of data about the places and the guides. And also to store data entered by
 the tourists.
-5.5 Business Rules
+
+**5.5 Business Rules**
+
 The students are getting a part time job and besides they will also get to know about the culture and tradition
 of the places from where the tourists belong.
-Appendices
 
-Appendix A
-Glossary
+# Appendices
+
+**Appendix A**
+**Glossary**
