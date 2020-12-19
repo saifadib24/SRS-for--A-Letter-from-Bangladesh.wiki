@@ -1,12 +1,19 @@
 Software Requirements Specification
 for
 A Letter from Bangladesh
+
 Prepared by
+
 Md. Rawnak Saif Adib (17511024)
+
 Shahriar Bulbul (17511025)
+
 Nur Mohammed Arefin (17511033)
+
 Bangladesh University of Professionals (BUP)
+
 ICT Project Management Lab(ICE-4202)
+
 5 December 2020
 
 
@@ -164,7 +171,44 @@ we would like to create an impact on the government tourism industry.
 
 # Chapter 3
 # External Interface Requirements
-**3.1 User Interfaces**
+
+**3.1 Functional Requirements**
+
+•As an User (Tourist)
+
+I can view the sites that have been most visited.
+
+I can see the seasonal attractions of every place.
+
+So that, I can plan my own trip and choose which guide I want.
+
+I will be able to see different pictures and videos of various popular spots.
+
+I can see the detailed guide about seasonal and major festivities on various locations.
+
+I can share my thought and and experience as a previous customer.
+
+I will be able to books a guide.
+
+•As a Tour Guide
+
+I can apply for a job as a guide as I am a student.
+
+I can create my own profile.
+
+I will be able to provide update about when I will be available.
+
+•As an Admin
+
+I will have full access to the system.
+
+I can monitor when a guide will be available or not.
+
+I can also see when how many tourists have registered and planned their trip.
+
+I may have full access to the database also.
+
+**3.2 User Interfaces**
 
 This software will consist of several pages with one home page and some other additional pages. In the upper
 side of the home page, there will be slide show of some attractive pictures from different sites of Bangladesh.
@@ -180,12 +224,12 @@ another page, where they will fill up a form.
 There will also be a button named “Admins”, through which admins can log in and check all the information
 and monitor the overall system.
 
-**3.2 Hardware Interfaces**
+**3.3 Hardware Interfaces**
 
 This app will be basically designed for windows-based desktop PCs. This app will take little space on computer
 memory. This app requires internet connection as it is an internet-based app.
 
-**3.3 Software Interfaces**
+**3.4 Software Interfaces**
 
 FRONT-END SOFTWARE: JFrame BACK-END SOFTWARE: JSP, JDBC, Xampp, html
 To build this software, we will use the above components. The main IDE will be Intellij Idea IDE. We will
@@ -193,15 +237,13 @@ use Xampp to create the database and the tables required. Html will be used to r
 wanted page. The given data of the users will be stored in the database automatically. Administrators can
 view, entry or edit data through login for the home page using their username and password if necessary.
 
-**3.4 Communications Interfaces**
+**3.5 Communications Interfaces**
 
 This software will be associated with e-mail in order to communicate with the tourists. Also, there will be
 data transfer and communication as the data given by the tourist needs to be collected and stored on our
 database.
 
-**3.5 Functional Requirements**
 
-The functional requirements has been mentioned specifically for every feature under Chapter 4.
 
 # Chapter 4
 # System Features
@@ -225,13 +267,7 @@ A few stimuli for the user action during the access of this feature is listed as
 
 3. Search result is to displayed in a “Scroll Down” page layout with site thumbnails and short description.
 
-`4.1.3 Functional Requirements`
 
-The functional requirements are listed below as per the requirements of this particular feature:
-
-REQ-1: MOST VISITED LIST
-
-REQ-2: SEASONAL ATTRACTIONS
 
 **4.2 Site Directory**
 
@@ -251,15 +287,8 @@ A few stimuli for the user action during the access of this feature is listed as
 
 3. Reviews: Describe the experience of our previous customers.
 
-`4.2.3 Functional Requirements`
 
-The functional requirements are listed below as the per the requirements of this particular feature:
 
-REQ-1: PHOTOBOOK
-
-REQ-2: FESTIVALS
-
-REQ-3: REVIEWS
 
 **4.3 Database**
 
@@ -277,13 +306,6 @@ A few stimuli for the user action during the access of this feature is listed as
 
 2. Apply: Allows a student to apply for a job as a guide.
 
-`4.3.3 Functional Requirements`
-
-The functional requirements are listed below as the per the requirements of this particular feature:
-
-REQ-1: BOOK NOW
-
-REQ-2: APPLY
 
 # Chapter 5
 # Other Non Functional Requirements
