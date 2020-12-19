@@ -1,6 +1,7 @@
 Software Requirements Specification
 for
-                                   A Letter from Bangladesh
+
+A Letter from Bangladesh
 
 Prepared by
 
@@ -174,7 +175,7 @@ we would like to create an impact on the government tourism industry.
 
 **3.1 Functional Requirements**
 
-•As an User (Tourist)
+**As an User (Tourist)**
 
 I can view the sites that have been most visited.
 
@@ -190,7 +191,7 @@ I can share my thought and and experience as a previous customer.
 
 I will be able to books a guide.
 
-•As a Tour Guide
+**As a Tour Guide**
 
 I can apply for a job as a guide as I am a student.
 
@@ -198,7 +199,7 @@ I can create my own profile.
 
 I will be able to provide update about when I will be available.
 
-•As an Admin
+**As an Admin**
 
 I will have full access to the system.
 
@@ -207,6 +208,8 @@ I can monitor when a guide will be available or not.
 I can also see when how many tourists have registered and planned their trip.
 
 I may have full access to the database also.
+
+
 
 **3.2 User Interfaces**
 
